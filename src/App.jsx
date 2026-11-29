@@ -4,13 +4,6 @@ const githubUrl = 'https://github.com/BigDutch15'
 const headline =
   'Engineering & Technology Leader | Platform, DevOps & Systems Integration | Modernizing Enterprise Systems | Building the Right Thing, the Right Way'
 
-const highlights = [
-  'At a national multi-brand healthcare services organization, re-platformed the commercial website off a legacy CMS onto a TypeScript front end and headless GraphQL CMS, cutting hundreds of thousands of dollars a year and moving releases from monthly to weekly.',
-  "Rolled out iPad-based patient check-in to that organization's 1,100+ dental offices across 45 states, integrated with the practice management system.",
-  'Replaced an OCR platform, cutting more than a hundred thousand dollars a year in licensing.',
-  'Led a 14-person team of developers, architects, and DevOps engineers building a locomotive IoT platform.',
-]
-
 const focus = [
   'Modernizing legacy enterprise systems without disrupting the business',
   'Cloud-native architecture, event-driven microservices, and Infrastructure as Code',
@@ -74,13 +67,6 @@ export default function App() {
             ownership, and engineering leadership. That path means I see technology from every side:
             the user, the business, and the team building it.
           </p>
-
-          <h3>A few highlights</h3>
-          <ul>
-            {highlights.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
 
           <h3>What I focus on</h3>
           <ul>
