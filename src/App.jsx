@@ -5,10 +5,10 @@ const headline =
   'Engineering & Technology Leader | Platform, DevOps & Systems Integration | Modernizing Enterprise Systems | Building the Right Thing, the Right Way'
 
 const highlights = [
-  'At TAG (The Aspen Group), re-platformed the commercial website off a legacy CMS onto a TypeScript front end and headless GraphQL CMS, cutting hundreds of thousands of dollars a year and moving releases from monthly to weekly.',
-  'Rolled out iPad-based patient check-in to 1,100+ TAG dental offices across 45 states, integrated with the practice management system.',
+  'At a national multi-brand healthcare services organization, re-platformed the commercial website off a legacy CMS onto a TypeScript front end and headless GraphQL CMS, cutting hundreds of thousands of dollars a year and moving releases from monthly to weekly.',
+  "Rolled out iPad-based patient check-in to that organization's 1,100+ dental offices across 45 states, integrated with the practice management system.",
   'Replaced an OCR platform, cutting more than a hundred thousand dollars a year in licensing.',
-  "Led a 14-person team of developers, architects, and DevOps engineers building Wi-Tronix's locomotive IoT platform.",
+  'Led a 14-person team of developers, architects, and DevOps engineers building a locomotive IoT platform.',
 ]
 
 const focus = [
@@ -89,7 +89,7 @@ export default function App() {
             ))}
           </ul>
 
-          <p>Currently a Principal Solutions Engineer at FORTH.</p>
+          <p>I'm in my current role as a Principal Solutions Engineer.</p>
           <p>
             I've done this across healthcare, logistics, and IoT, and I'm always glad to connect
             with fellow technology leaders and people tackling hard modernization problems.
