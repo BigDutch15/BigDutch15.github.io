@@ -1,36 +1,114 @@
-// Edit these to change what the home page shows.
-const profile = {
-  name: 'BigDutch15',
-  tagline: 'Welcome to my home page.',
-  about:
-    'I build front ends with Vue, React, Next.js, and Angular, and back ends in C#. I manage the infrastructure behind them with Terraform, CI/CD pipelines, Docker, and Kubernetes. Outside of work I run a homelab on Proxmox and OpenWRT, where I try out new tools and setups. I also work with Claude Code and run open-source models locally with Ollama. This site is my home base, and my GitHub has the code behind my projects.',
+const linkedInUrl = 'https://www.linkedin.com/in/waynevandervelde/'
+const githubUrl = 'https://github.com/BigDutch15'
+
+const headline =
+  'Engineering & Technology Leader | Platform, DevOps & Systems Integration | Modernizing Enterprise Systems | Building the Right Thing, the Right Way'
+
+const highlights = [
+  'At TAG (The Aspen Group), re-platformed the commercial website off a legacy CMS onto a TypeScript front end and headless GraphQL CMS, cutting hundreds of thousands of dollars a year and moving releases from monthly to weekly.',
+  'Rolled out iPad-based patient check-in to 1,100+ TAG dental offices across 45 states, integrated with the practice management system.',
+  'Replaced an OCR platform, cutting more than a hundred thousand dollars a year in licensing.',
+  "Led a 14-person team of developers, architects, and DevOps engineers building Wi-Tronix's locomotive IoT platform.",
+]
+
+const focus = [
+  'Modernizing legacy enterprise systems without disrupting the business',
+  'Cloud-native architecture, event-driven microservices, and Infrastructure as Code',
+  'DevOps maturity through CI/CD and platform engineering',
+  'Building and coaching high-performing engineering teams',
+  'Bridging product vision and technical execution',
+]
+
+function ExternalLink({ href, className, children }) {
+  return (
+    <a className={className} href={href} target="_blank" rel="noopener noreferrer">
+      {children}
+      <span className="visually-hidden"> (opens in a new tab)</span>
+    </a>
+  )
 }
 
-const links = [{ label: 'GitHub', href: 'https://github.com/BigDutch15' }]
+function skipToAbout(event) {
+  const heading = document.getElementById('about-heading')
+  if (!heading) return
+  event.preventDefault()
+  history.pushState(null, '', '#about')
+  heading.focus()
+  heading.scrollIntoView({ block: 'start' })
+}
 
 export default function App() {
   return (
-    <main className="home">
-      <header>
-        <h1>{profile.name}</h1>
-        <p className="tagline">{profile.tagline}</p>
-      </header>
+    <>
+      <a className="skip-link" href="#about" onClick={skipToAbout}>
+        Skip to about
+      </a>
+      <main className="home">
+        <header className="hero">
+          <h1>Wayne VanderVelde</h1>
+          <p className="headline">{headline}</p>
+          <nav aria-label="Primary">
+            <ul className="actions">
+              <li>
+                <ExternalLink className="button primary" href={linkedInUrl}>
+                  View LinkedIn
+                </ExternalLink>
+              </li>
+              <li>
+                <ExternalLink className="button secondary" href={githubUrl}>
+                  GitHub
+                </ExternalLink>
+              </li>
+            </ul>
+          </nav>
+        </header>
 
-      <section className="about">
-        <p>{profile.about}</p>
-      </section>
+        <section className="about" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading" tabIndex={-1}>
+            About
+          </h2>
+          <p>I help companies build the right thing, the right way.</p>
+          <p>
+            I started my career on the front lines, supporting the systems that run trucking
+            terminals and logistics operations, then moved into business analysis, product
+            ownership, and engineering leadership. That path means I see technology from every side:
+            the user, the business, and the team building it.
+          </p>
 
-      <nav aria-label="Links">
-        <ul className="links">
-          {links.map((link) => (
-            <li key={link.href}>
-              <a href={link.href} target="_blank" rel="noreferrer">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-    </main>
+          <h3>A few highlights</h3>
+          <ul>
+            {highlights.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+
+          <h3>What I focus on</h3>
+          <ul>
+            {focus.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+
+          <p>Currently a Principal Solutions Engineer at FORTH.</p>
+          <p>
+            I've done this across healthcare, logistics, and IoT, and I'm always glad to connect
+            with fellow technology leaders and people tackling hard modernization problems.
+          </p>
+        </section>
+
+        <footer className="site-footer">
+          <nav aria-label="Footer">
+            <ul className="footer-links">
+              <li>
+                <ExternalLink href={linkedInUrl}>LinkedIn</ExternalLink>
+              </li>
+              <li>
+                <ExternalLink href={githubUrl}>GitHub</ExternalLink>
+              </li>
+            </ul>
+          </nav>
+        </footer>
+      </main>
+    </>
   )
 }
