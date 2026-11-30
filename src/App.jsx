@@ -38,22 +38,24 @@ export default function App() {
       </a>
       <main className="home">
         <header className="hero">
-          <h1>Wayne VanderVelde</h1>
-          <p className="headline">{headline}</p>
-          <nav aria-label="Primary">
-            <ul className="actions">
-              <li>
-                <ExternalLink className="button primary" href={linkedInUrl}>
-                  View LinkedIn
-                </ExternalLink>
-              </li>
-              <li>
-                <ExternalLink className="button secondary" href={githubUrl}>
-                  GitHub
-                </ExternalLink>
-              </li>
-            </ul>
-          </nav>
+          <div className="hero-inner">
+            <h1>Wayne VanderVelde</h1>
+            <p className="headline">{headline}</p>
+            <nav aria-label="Primary">
+              <ul className="actions">
+                <li>
+                  <ExternalLink className="button primary" href={linkedInUrl}>
+                    View LinkedIn
+                  </ExternalLink>
+                </li>
+                <li>
+                  <ExternalLink className="button secondary" href={githubUrl}>
+                    GitHub
+                  </ExternalLink>
+                </li>
+              </ul>
+            </nav>
+          </div>
         </header>
 
         <section className="about" id="about" aria-labelledby="about-heading">
