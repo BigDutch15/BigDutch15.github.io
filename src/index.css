@@ -48,9 +48,61 @@ body {
 }
 
 .home {
+  padding-bottom: 4rem;
+}
+
+.hero {
+  color: #f4f4f5;
+  background-color: #0b1020;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(8, 10, 18, 0.94) 0%,
+      rgba(8, 10, 18, 0.88) 28%,
+      rgba(8, 10, 18, 0.62) 48%,
+      rgba(8, 10, 18, 0.28) 68%,
+      rgba(8, 10, 18, 0.12) 100%
+    ),
+    url('/hero.jpg');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  padding: 3.5rem 1.25rem 3rem;
+}
+
+.hero-inner {
   max-width: 46rem;
   margin: 0 auto;
-  padding: 3.5rem 1.25rem 4rem;
+}
+
+.hero .headline {
+  color: #e8e8ea;
+}
+
+.hero .button.primary {
+  background: #3b6cf5;
+  border-color: #3b6cf5;
+  color: #ffffff;
+}
+
+.hero .button.secondary {
+  background: transparent;
+  color: #f4f4f5;
+  border-color: #f4f4f5;
+}
+
+.hero .button:focus-visible {
+  outline-color: #f4f4f5;
+}
+
+.hero .button.primary:hover {
+  filter: brightness(1.08);
+}
+
+.hero .button.secondary:hover,
+.hero .button.secondary:focus-visible {
+  background: #f4f4f5;
+  color: #12141a;
 }
 
 .hero h1 {
@@ -116,6 +168,15 @@ body {
 .button.secondary:focus-visible {
   background: var(--accent);
   color: var(--accent-fg);
+}
+
+.about,
+.site-footer {
+  max-width: 46rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
 }
 
 .about {
@@ -216,8 +277,17 @@ body {
 }
 
 @media (max-width: 480px) {
-  .home {
+  .hero {
     padding-top: 2.5rem;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(8, 10, 18, 0.96) 0%,
+        rgba(8, 10, 18, 0.92) 45%,
+        rgba(8, 10, 18, 0.78) 70%,
+        rgba(8, 10, 18, 0.62) 100%
+      ),
+      url('/hero.jpg');
   }
 
   .actions {
